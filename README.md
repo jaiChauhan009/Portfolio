@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-11-28)_
 - `ChitChat-app` — jai _(2026-11-28)_
 - `movie-hub` — jai _(2026-11-28)_
 - `docintel` — Initial commit: DocIntel document intelligence platform _(2026-11-28)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-11-28)_
 - `OnlineTicToe` — TicToe Application _(2026-11-28)_
 - `Bet-to-get` — jai _(2026-11-28)_
+- `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-11-28)_
 <!--END_SECTION:activity-->
