@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `jaiChauhan009` — Revise README with updated profile and projects _(2026-11-28)_
 - `OnlineTicToe` — TicToe Application _(2026-11-28)_
 - `Bet-to-get` — jai _(2026-11-28)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-11-28)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Weather_Application` — 0.0.1 _(2026-11-28)_
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-11-29)_
 - `movie-hub` — jai _(2026-11-29)_
+- `Trip_Planer` — jai _(2026-11-29)_
 <!--END_SECTION:activity-->
