@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `voting_back` — Initial commit _(2026-11-28)_
 - `wallmart-data-anlysis` — jai _(2026-11-28)_
 - `MultiPlayer_Game` — v0.0.1 _(2026-11-28)_
 - `Weather_Application` — 0.0.1 _(2026-11-28)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Weather_Application` — 0.0.1 _(2026-11-29)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-11-29)_
 - `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2026-12-01)_
+- `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-01)_
 <!--END_SECTION:activity-->
