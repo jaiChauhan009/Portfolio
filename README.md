@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Bet-to-get` — jai _(2026-12-01)_
 - `Book_Quotes_Hub` — jai _(2026-12-02)_
 - `make-my-trip` — jai _(2026-12-02)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-02)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `mx-lite-wallet` — 0.0.1 _(2026-12-02)_
 - `uberBooking` — Initial commit _(2026-12-02)_
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-02)_
+- `fitsphere` — changes _(2026-12-02)_
 <!--END_SECTION:activity-->
