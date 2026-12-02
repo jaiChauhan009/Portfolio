@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Voice-translator` — jai _(2026-12-01)_
 - `uberBooking` — Initial commit _(2026-12-01)_
 - `TripOn` — hello _(2026-12-01)_
 - `Portfolio` — docs: update activity — Aggroso_assesment _(2026-12-01)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `make-my-trip` — jai _(2026-12-02)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-02)_
 - `docintel` — Initial commit: DocIntel document intelligence platform _(2026-12-02)_
+- `go-framework` — jai _(2026-12-02)_
 <!--END_SECTION:activity-->
