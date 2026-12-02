@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2026-12-01)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-01)_
 - `Chat-app` — jai _(2026-12-01)_
 - `book-store` — jai _(2026-12-01)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Portfolio` — docs: update activity — Aggroso_assesment _(2026-12-01)_
 - `ChitChat-app` — jai _(2026-12-01)_
 - `Bet-to-get` — jai _(2026-12-01)_
+- `Book_Quotes_Hub` — jai _(2026-12-02)_
 <!--END_SECTION:activity-->
