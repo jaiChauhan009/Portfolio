@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Trip-Booking` — jai _(2026-12-03)_
 - `make-my-trip` — jai _(2026-12-03)_
 - `Book_Quotes_Hub` — jai _(2026-12-03)_
 - `Trip_Planner` — v0.0.1 _(2026-12-03)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Trip_Planer` — jai _(2026-12-03)_
 - `Portfolio` — docs: update activity — Trip_Planer _(2026-12-05)_
 - `Weather_Application` — 0.0.1 _(2026-12-05)_
+- `Bet-to-get` — jai _(2026-12-05)_
 <!--END_SECTION:activity-->
