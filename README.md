@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Book_Quotes_Hub` — jai _(2026-12-03)_
 - `Trip_Planner` — v0.0.1 _(2026-12-03)_
 - `Portfolio` — docs: update activity — fitsphere _(2026-12-03)_
 - `fitsphere` — changes _(2026-12-03)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Weather_Application` — 0.0.1 _(2026-12-05)_
 - `Bet-to-get` — jai _(2026-12-05)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-05)_
+- `uberBooking` — Initial commit _(2026-12-05)_
 <!--END_SECTION:activity-->
