@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `fitsphere` — changes _(2026-12-02)_
 - `runrealm` — changes _(2026-12-03)_
 - `Trip-Booking` — jai _(2026-12-03)_
 - `make-my-trip` — jai _(2026-12-03)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `fitsphere` — changes _(2026-12-03)_
 - `voting-app` — jai _(2026-12-03)_
 - `Trip_Planer` — jai _(2026-12-03)_
+- `Portfolio` — docs: update activity — Trip_Planer _(2026-12-05)_
 <!--END_SECTION:activity-->
