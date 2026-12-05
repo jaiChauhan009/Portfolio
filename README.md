@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `fitsphere` — changes _(2026-12-03)_
 - `voting-app` — jai _(2026-12-03)_
 - `Trip_Planer` — jai _(2026-12-03)_
 - `Portfolio` — docs: update activity — Trip_Planer _(2026-12-05)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `uberBooking` — Initial commit _(2026-12-05)_
 - `TripOn` — hello _(2026-12-05)_
 - `Trip_Planer` — jai _(2026-12-05)_
+- `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2026-12-05)_
 <!--END_SECTION:activity-->
