@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-05)_
 - `uberBooking` — Initial commit _(2026-12-05)_
 - `TripOn` — hello _(2026-12-05)_
 - `Trip_Planer` — jai _(2026-12-05)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `mx-lite-wallet` — 0.0.1 _(2026-12-05)_
 - `fitsphere` — changes _(2026-12-05)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-05)_
+- `MutliPlayerGame` — My MESSAGE _(2026-12-05)_
 <!--END_SECTION:activity-->
