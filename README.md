@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `mx-lite-wallet` — 0.0.1 _(2026-12-07)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-07)_
 - `Book_Quotes_Hub` — jai _(2026-12-07)_
 - `go-redis` — jai _(2026-12-07)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-08)_
 - `OnlineTicToe` — TicToe Application _(2026-12-08)_
 - `java_test` — Merge pull request #1 from jaiChauhan009/jai/dev _(2026-12-08)_
+- `Trip_Planer` — jai _(2026-12-08)_
 <!--END_SECTION:activity-->
