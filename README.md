@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `java_test` — Merge pull request #1 from jaiChauhan009/jai/dev _(2026-12-08)_
 - `Trip_Planer` — jai _(2026-12-08)_
 - `Portfolio` — docs: update activity — Trip_Planer _(2026-12-09)_
 - `go-framework` — jai _(2026-12-09)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `book-store` — jai _(2026-12-09)_
 - `voting_back` — Initial commit _(2026-12-09)_
 - `mx-lite-wallet` — 0.0.1 _(2026-12-09)_
+- `MultiPlayer_Game` — v0.0.1 _(2026-12-09)_
 <!--END_SECTION:activity-->
