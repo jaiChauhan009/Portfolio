@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `go-redis` — jai _(2026-12-07)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-07)_
 - `voting-app` — jai _(2026-12-07)_
 - `Portfolio` — docs: update activity — voting-app _(2026-12-08)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Trip_Planer` — jai _(2026-12-08)_
 - `Portfolio` — docs: update activity — Trip_Planer _(2026-12-09)_
 - `go-framework` — jai _(2026-12-09)_
+- `atlas_project` — gitignore: cron job logs _(2026-12-09)_
 <!--END_SECTION:activity-->
