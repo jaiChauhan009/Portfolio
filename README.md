@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `voting_back` — Initial commit _(2026-12-09)_
 - `mx-lite-wallet` — 0.0.1 _(2026-12-09)_
 - `MultiPlayer_Game` — v0.0.1 _(2026-12-09)_
 - `wallmart-data-anlysis` — jai _(2026-12-09)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `go-framework` — jai _(2026-12-10)_
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-10)_
 - `book-store` — jai _(2026-12-10)_
+- `voting_back` — Initial commit _(2026-12-10)_
 <!--END_SECTION:activity-->
