@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `atlas_project` — gitignore: cron job logs _(2026-12-09)_
 - `Book_Quotes_Hub` — jai _(2026-12-09)_
 - `OnlineTicToe` — TicToe Application _(2026-12-09)_
 - `book-store` — jai _(2026-12-09)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `wallmart-data-anlysis` — jai _(2026-12-09)_
 - `Portfolio` — docs: update activity — wallmart-data-anlysis _(2026-12-10)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-10)_
+- `make-my-trip` — jai _(2026-12-10)_
 <!--END_SECTION:activity-->
