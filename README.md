@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `make-my-trip` — jai _(2026-12-10)_
 - `go-framework` — jai _(2026-12-10)_
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-10)_
 - `book-store` — jai _(2026-12-10)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `ChatApplication` — Merge branch 'main' of https://github.com/jaiChauhan009/ChatApplication _(2026-12-11)_
 - `java_test` — Merge pull request #1 from jaiChauhan009/jai/dev _(2026-12-11)_
 - `flow` — Initial commit _(2026-12-11)_
+- `uberBooking` — Initial commit _(2026-12-11)_
 <!--END_SECTION:activity-->
