@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `voting_back` — Initial commit _(2026-12-10)_
 - `dateapp` — Initial commit _(2026-12-11)_
 - `atlas_project` — gitignore: cron job logs _(2026-12-11)_
 - `ChatApplication` — Merge branch 'main' of https://github.com/jaiChauhan009/ChatApplication _(2026-12-11)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `movie-hub` — jai _(2026-12-11)_
 - `runrealm` — changes _(2026-12-11)_
 - `ChitChat-app` — jai _(2026-12-11)_
+- `docintel` — Initial commit: DocIntel document intelligence platform _(2026-12-11)_
 <!--END_SECTION:activity-->
