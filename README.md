@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `wallmart-data-anlysis` — jai _(2026-12-09)_
 - `Portfolio` — docs: update activity — wallmart-data-anlysis _(2026-12-10)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-10)_
 - `make-my-trip` — jai _(2026-12-10)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `voting_back` — Initial commit _(2026-12-10)_
 - `dateapp` — Initial commit _(2026-12-11)_
 - `atlas_project` — gitignore: cron job logs _(2026-12-11)_
+- `ChatApplication` — Merge branch 'main' of https://github.com/jaiChauhan009/ChatApplication _(2026-12-11)_
 <!--END_SECTION:activity-->
