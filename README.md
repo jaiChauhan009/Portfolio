@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `ChitChat-app` — jai _(2026-12-11)_
 - `docintel` — Initial commit: DocIntel document intelligence platform _(2026-12-11)_
 - `uberBooking` — Initial commit _(2026-12-12)_
 - `movie-hub` — jai _(2026-12-12)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `voting_back` — Initial commit _(2026-12-12)_
 - `voting-app` — jai _(2026-12-12)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-13)_
+- `Portfolio` — docs: update activity — voting-app _(2026-12-13)_
 <!--END_SECTION:activity-->
