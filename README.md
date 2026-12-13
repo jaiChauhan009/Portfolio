@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `ChatApplication` — Merge branch 'main' of https://github.com/jaiChauhan009/ChatApplication _(2026-12-12)_
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-12)_
 - `voting_back` — Initial commit _(2026-12-12)_
 - `voting-app` — jai _(2026-12-12)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-13)_
 - `Weather_Application` — 0.0.1 _(2026-12-13)_
 - `atlas_project` — gitignore: cron job logs _(2026-12-13)_
+- `fitsphere` — changes _(2026-12-13)_
 <!--END_SECTION:activity-->
