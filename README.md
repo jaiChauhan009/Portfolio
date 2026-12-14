@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `ChatApplication` — Merge branch 'main' of https://github.com/jaiChauhan009/ChatApplication _(2026-12-13)_
 - `flow` — Initial commit _(2026-12-13)_
 - `ChitChat-app` — jai _(2026-12-14)_
 - `dateapp` — Initial commit _(2026-12-14)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `make-my-trip` — jai _(2026-12-14)_
 - `Weather_Application` — 0.0.1 _(2026-12-14)_
 - `MakePayment` — My payment Applicaiton _(2026-12-14)_
+- `TripOn` — hello _(2026-12-14)_
 <!--END_SECTION:activity-->
