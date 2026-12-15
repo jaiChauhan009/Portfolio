@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Chat-app` — jai _(2026-12-14)_
 - `Trip_Planner` — v0.0.1 _(2026-12-14)_
 - `docintel` — Initial commit: DocIntel document intelligence platform _(2026-12-14)_
 - `make-my-trip` — jai _(2026-12-14)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `uberBooking` — Initial commit _(2026-12-14)_
 - `voting_back` — Initial commit _(2026-12-15)_
 - `Weather_Application` — 0.0.1 _(2026-12-15)_
+- `runrealm` — changes _(2026-12-15)_
 <!--END_SECTION:activity-->
