@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `TripOn` — hello _(2026-12-14)_
 - `uberBooking` — Initial commit _(2026-12-14)_
 - `voting_back` — Initial commit _(2026-12-15)_
 - `Weather_Application` — 0.0.1 _(2026-12-15)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `movie-hub` — jai _(2026-12-15)_
 - `java_test` — Merge pull request #1 from jaiChauhan009/jai/dev _(2026-12-15)_
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-15)_
+- `TaskTracker` — 0.0.1 _(2026-12-15)_
 <!--END_SECTION:activity-->
