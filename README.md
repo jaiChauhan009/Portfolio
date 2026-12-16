@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `voting_back` — Initial commit _(2026-12-15)_
 - `Weather_Application` — 0.0.1 _(2026-12-15)_
 - `runrealm` — changes _(2026-12-15)_
 - `ChatApplication` — Merge branch 'main' of https://github.com/jaiChauhan009/ChatApplication _(2026-12-15)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-15)_
 - `TaskTracker` — 0.0.1 _(2026-12-15)_
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-16)_
+- `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2026-12-16)_
 <!--END_SECTION:activity-->
