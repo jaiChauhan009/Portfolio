@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `voting_back` — Initial commit _(2026-12-16)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-16)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-16)_
 - `mx-lite-wallet` — 0.0.1 _(2026-12-16)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2026-12-16)_
 - `Trip_Planer` — jai _(2026-12-17)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-17)_
+- `mx-lite-wallet` — 0.0.1 _(2026-12-17)_
 <!--END_SECTION:activity-->
