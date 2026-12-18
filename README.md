@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Trip_Planer` — jai _(2026-12-17)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-17)_
 - `mx-lite-wallet` — 0.0.1 _(2026-12-17)_
 - `book-store` — jai _(2026-12-17)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `MultiPlayer_Game` — v0.0.1 _(2026-12-17)_
 - `Trip-Booking` — jai _(2026-12-18)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-18)_
+- `Chat-app` — jai _(2026-12-18)_
 <!--END_SECTION:activity-->
