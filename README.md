@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Trip-Booking` — jai _(2026-12-18)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-18)_
 - `Chat-app` — jai _(2026-12-18)_
 - `ChitChat-app` — jai _(2026-12-18)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2026-12-19)_
 - `go-redis` — jai _(2026-12-19)_
 - `fitsphere` — changes _(2026-12-19)_
+- `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-19)_
 <!--END_SECTION:activity-->
