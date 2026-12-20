@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2026-12-19)_
 - `go-redis` — jai _(2026-12-19)_
 - `fitsphere` — changes _(2026-12-19)_
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-19)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `fitsphere` — changes _(2026-12-20)_
 - `runrealm` — changes _(2026-12-20)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-20)_
+- `wallmart-data-anlysis` — jai _(2026-12-20)_
 <!--END_SECTION:activity-->
