@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `ChitChat-app` — jai _(2026-12-18)_
 - `runrealm` — changes _(2026-12-18)_
 - `voting_back` — Initial commit _(2026-12-18)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-18)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-19)_
 - `MakePayment` — My payment Applicaiton _(2026-12-19)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-19)_
+- `Trip-Booking` — jai _(2026-12-20)_
 <!--END_SECTION:activity-->
