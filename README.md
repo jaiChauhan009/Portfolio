@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `fitsphere` — changes _(2026-12-19)_
 - `jaiChauhan009` — Revise README with updated profile and projects _(2026-12-19)_
 - `MakePayment` — My payment Applicaiton _(2026-12-19)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-19)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-20)_
 - `wallmart-data-anlysis` — jai _(2026-12-20)_
 - `atlas_project` — gitignore: cron job logs _(2026-12-20)_
+- `movie-hub` — jai _(2026-12-20)_
 <!--END_SECTION:activity-->
