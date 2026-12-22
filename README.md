@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `MakePayment` — My payment Applicaiton _(2026-12-20)_
 - `Voice-translator` — jai _(2026-12-22)_
 - `go-redis` — jai _(2026-12-22)_
 - `Trip_Planner` — v0.0.1 _(2026-12-22)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Bet-to-get` — jai _(2026-12-22)_
 - `MultiPlayer_Game` — v0.0.1 _(2026-12-22)_
 - `TripOn` — hello _(2026-12-22)_
+- `Bet-to-get` — jai _(2026-12-22)_
 <!--END_SECTION:activity-->
