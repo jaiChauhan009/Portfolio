@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `go-redis` — jai _(2026-12-22)_
 - `Trip_Planner` — v0.0.1 _(2026-12-22)_
 - `wallmart-data-anlysis` — jai _(2026-12-22)_
 - `atlas_project` — gitignore: cron job logs _(2026-12-22)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `TripOn` — hello _(2026-12-22)_
 - `Bet-to-get` — jai _(2026-12-22)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-22)_
+- `runrealm` — changes _(2026-12-22)_
 <!--END_SECTION:activity-->
