@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `atlas_project` — gitignore: cron job logs _(2026-12-20)_
 - `movie-hub` — jai _(2026-12-20)_
 - `MakePayment` — My payment Applicaiton _(2026-12-20)_
 - `Voice-translator` — jai _(2026-12-22)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `atlas_project` — gitignore: cron job logs _(2026-12-22)_
 - `TaskTracker` — 0.0.1 _(2026-12-22)_
 - `Bet-to-get` — jai _(2026-12-22)_
+- `MultiPlayer_Game` — v0.0.1 _(2026-12-22)_
 <!--END_SECTION:activity-->
