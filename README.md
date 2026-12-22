@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Trip-Booking` — jai _(2026-12-20)_
 - `fitsphere` — changes _(2026-12-20)_
 - `runrealm` — changes _(2026-12-20)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-20)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `MakePayment` — My payment Applicaiton _(2026-12-20)_
 - `Voice-translator` — jai _(2026-12-22)_
 - `go-redis` — jai _(2026-12-22)_
+- `Trip_Planner` — v0.0.1 _(2026-12-22)_
 <!--END_SECTION:activity-->
