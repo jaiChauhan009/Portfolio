@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `TripOn` — hello _(2026-12-22)_
 - `Bet-to-get` — jai _(2026-12-22)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2026-12-22)_
 - `runrealm` — changes _(2026-12-22)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `runrealm` — changes _(2026-12-23)_
 - `OnlineTicToe` — TicToe Application _(2026-12-23)_
 - `Portfolio` — docs: update activity — voting_server _(2026-12-23)_
+- `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-23)_
 <!--END_SECTION:activity-->
