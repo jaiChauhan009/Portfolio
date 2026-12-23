@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `TaskTracker` — 0.0.1 _(2026-12-22)_
 - `Bet-to-get` — jai _(2026-12-22)_
 - `MultiPlayer_Game` — v0.0.1 _(2026-12-22)_
 - `TripOn` — hello _(2026-12-22)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-22)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-22)_
 - `voting_server` — jai _(2026-12-22)_
+- `runrealm` — changes _(2026-12-23)_
 <!--END_SECTION:activity-->
