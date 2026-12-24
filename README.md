@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Book_Quotes_Hub` — jai _(2026-12-23)_
 - `ChatApplication` — Merge branch 'main' of https://github.com/jaiChauhan009/ChatApplication _(2026-12-23)_
 - `Book_Quotes_Hub` — jai _(2026-12-24)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-24)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `TripOn` — hello _(2026-12-24)_
 - `voting_back` — Initial commit _(2026-12-24)_
 - `fitsphere` — changes _(2026-12-24)_
+- `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-24)_
 <!--END_SECTION:activity-->
