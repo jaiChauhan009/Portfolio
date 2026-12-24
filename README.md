@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-23)_
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-23)_
 - `ChitChat-app` — jai _(2026-12-23)_
 - `mx-lite-wallet` — 0.0.1 _(2026-12-23)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-24)_
 - `OnlineTicToe` — TicToe Application _(2026-12-24)_
 - `runrealm` — changes _(2026-12-24)_
+- `Trip_Planer` — jai _(2026-12-24)_
 <!--END_SECTION:activity-->
