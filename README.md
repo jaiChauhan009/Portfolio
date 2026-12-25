@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Book_Quotes_Hub` — jai _(2026-12-24)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-24)_
 - `OnlineTicToe` — TicToe Application _(2026-12-24)_
 - `runrealm` — changes _(2026-12-24)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `fitsphere` — changes _(2026-12-24)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-24)_
 - `voting-app` — jai _(2026-12-24)_
+- `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-25)_
 <!--END_SECTION:activity-->
