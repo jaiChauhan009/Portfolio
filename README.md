@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `TripOn` — hello _(2026-12-24)_
 - `voting_back` — Initial commit _(2026-12-24)_
 - `fitsphere` — changes _(2026-12-24)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-24)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `docintel` — Initial commit: DocIntel document intelligence platform _(2026-12-25)_
 - `go-framework` — jai _(2026-12-25)_
 - `fitsphere` — changes _(2026-12-25)_
+- `OnlineTicToe` — TicToe Application _(2026-12-25)_
 <!--END_SECTION:activity-->
