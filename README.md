@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `voting_back` — Initial commit _(2026-12-24)_
 - `fitsphere` — changes _(2026-12-24)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-24)_
 - `voting-app` — jai _(2026-12-24)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `go-framework` — jai _(2026-12-25)_
 - `fitsphere` — changes _(2026-12-25)_
 - `OnlineTicToe` — TicToe Application _(2026-12-25)_
+- `wallmart-data-anlysis` — jai _(2026-12-26)_
 <!--END_SECTION:activity-->
