@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Book_Quotes_Hub` — jai _(2026-12-27)_
 - `Chat-app` — jai _(2026-12-27)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-29)_
 - `runrealm` — changes _(2026-12-29)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `voting_back` — Initial commit _(2026-12-29)_
 - `Portfolio` — docs: update activity — Chat-app _(2026-12-29)_
 - `Aggroso_assesment` — docs: add prominent Reviewer Remarks & Submission Notes section to README _(2026-12-29)_
+- `dateapp` — Initial commit _(2026-12-29)_
 <!--END_SECTION:activity-->
