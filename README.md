@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `flow` — Initial commit _(2026-12-26)_
 - `MultiPlayer_Game` — v0.0.1 _(2026-12-26)_
 - `TaskTracker` — 0.0.1 _(2026-12-27)_
 - `java_test` — Merge pull request #1 from jaiChauhan009/jai/dev _(2026-12-27)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Chat-app` — jai _(2026-12-27)_
 - `trackit_privacy_policy` — Publish TrackIt privacy policy page _(2026-12-29)_
 - `runrealm` — changes _(2026-12-29)_
+- `TaskTracker` — 0.0.1 _(2026-12-29)_
 <!--END_SECTION:activity-->
