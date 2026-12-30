@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `voting-app` — jai _(2026-12-29)_
 - `Book_Quotes_Hub` — jai _(2026-12-29)_
 - `atlas_project` — gitignore: cron job logs _(2026-12-29)_
 - `Portfolio` — docs: update activity — Aggroso_assesment _(2026-12-29)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `MutliPlayerGame` — My MESSAGE _(2026-12-30)_
 - `mx-lite-wallet` — 0.0.1 _(2026-12-30)_
 - `TaskTracker` — 0.0.1 _(2026-12-30)_
+- `Portfolio` — docs: update activity — Portfolio _(2026-12-30)_
 <!--END_SECTION:activity-->
