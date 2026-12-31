@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Portfolio` — docs: update activity — Aggroso_assesment _(2026-12-29)_
 - `movie-hub` — jai _(2026-12-30)_
 - `flow` — Initial commit _(2026-12-30)_
 - `voting_back` — Initial commit _(2026-12-30)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Portfolio` — docs: update activity — Portfolio _(2026-12-30)_
 - `uberBooking` — Initial commit _(2026-12-30)_
 - `dateapp` — Initial commit _(2026-12-30)_
+- `make-my-trip` — jai _(2026-12-31)_
 <!--END_SECTION:activity-->
