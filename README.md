@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `uberBooking` — Initial commit _(2026-12-30)_
 - `dateapp` — Initial commit _(2026-12-30)_
 - `make-my-trip` — jai _(2026-12-31)_
 - `Book_Quotes_Hub` — jai _(2026-12-31)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-31)_
 - `Voice-translator` — jai _(2026-12-31)_
 - `book-store` — jai _(2026-12-31)_
+- `voting-app` — jai _(2026-12-31)_
 <!--END_SECTION:activity-->
