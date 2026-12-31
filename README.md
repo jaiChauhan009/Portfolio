@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `mx-lite-wallet` — 0.0.1 _(2026-12-30)_
 - `TaskTracker` — 0.0.1 _(2026-12-30)_
 - `Portfolio` — docs: update activity — Portfolio _(2026-12-30)_
 - `uberBooking` — Initial commit _(2026-12-30)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Weather_Application` — 0.0.1 _(2026-12-31)_
 - `MakePayment` — My payment Applicaiton _(2026-12-31)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-31)_
+- `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-31)_
 <!--END_SECTION:activity-->
