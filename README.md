@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `flow` — Initial commit _(2026-12-30)_
 - `voting_back` — Initial commit _(2026-12-30)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-30)_
 - `mx-lite-wallet` — 0.0.1 _(2026-12-30)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `dateapp` — Initial commit _(2026-12-30)_
 - `make-my-trip` — jai _(2026-12-31)_
 - `Book_Quotes_Hub` — jai _(2026-12-31)_
+- `Weather_Application` — 0.0.1 _(2026-12-31)_
 <!--END_SECTION:activity-->
