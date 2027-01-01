@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `Weather_Application` — 0.0.1 _(2026-12-31)_
 - `MakePayment` — My payment Applicaiton _(2026-12-31)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-31)_
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-31)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `OnlineTicToe` — TicToe Application _(2027-01-01)_
 - `MutliPlayerGame` — My MESSAGE _(2027-01-01)_
 - `Book_Quotes_Hub` — jai _(2027-01-01)_
+- `asset-checkout-service` — Remove recording note from known gaps _(2027-01-01)_
 <!--END_SECTION:activity-->
