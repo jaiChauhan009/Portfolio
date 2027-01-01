@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `MakePayment` — My payment Applicaiton _(2026-12-31)_
 - `MutliPlayerGame` — My MESSAGE _(2026-12-31)_
 - `runrealm-lite` — Merge GitHub repo init (keep project tree) _(2026-12-31)_
 - `Voice-translator` — jai _(2026-12-31)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `MutliPlayerGame` — My MESSAGE _(2027-01-01)_
 - `Book_Quotes_Hub` — jai _(2027-01-01)_
 - `asset-checkout-service` — Remove recording note from known gaps _(2027-01-01)_
+- `roomscan` — Deploy script: prune old Docker images and build cache after each build (a full  _(2027-01-01)_
 <!--END_SECTION:activity-->
