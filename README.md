@@ -56,7 +56,6 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 ## Recent GitHub Activity
 
 <!--START_SECTION:activity-->
-- `book-store` — jai _(2026-12-31)_
 - `voting-app` — jai _(2026-12-31)_
 - `OnlineTicToe` — TicToe Application _(2027-01-01)_
 - `MutliPlayerGame` — My MESSAGE _(2027-01-01)_
@@ -66,4 +65,5 @@ I’m a final-year CSE student from NIT Kurukshetra with hands-on experience in 
 - `Chat-app` — jai _(2027-01-01)_
 - `movie-hub` — jai _(2027-01-01)_
 - `uberBooking` — Initial commit _(2027-01-01)_
+- `ChitChat-app` — jai _(2027-01-01)_
 <!--END_SECTION:activity-->
